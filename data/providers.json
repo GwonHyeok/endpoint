@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-28T15:50:46.486Z",
+  "generated_at": "2026-11-29T15:56:42.781Z",
   "status": "ok",
   "source": "data/endpoints_full.json.gz",
-  "scanned": 224726,
+  "scanned": 225868,
   "subset": false,
   "firstParty": [
     {
@@ -320,9 +320,9 @@
     {
       "host": "sol.blockrun.ai",
       "name": "BlockRun on Solana — pay-per-request AI, settled in USDC",
-      "count": 30,
-      "priced": 18,
-      "priceMedian": 0.045,
+      "count": 32,
+      "priced": 20,
+      "priceMedian": 0.04,
       "topCategory": "compute",
       "networks": [
         "Solana"
