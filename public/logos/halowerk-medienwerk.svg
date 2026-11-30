@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="HALOWERK medienwerk">
-  <rect width="64" height="64" rx="14" fill="#111827"/>
-  <path d="M16 42 L26 22 L32 34 L38 26 L48 42" fill="none" stroke="#e5e7eb" stroke-width="4"
-        stroke-linecap="round" stroke-linejoin="round"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" aria-label="HALOWERK medienwerk" role="img" viewBox="0 0 64 64"><rect width="64" height="64" fill="#111827" rx="14"/><path fill="none" stroke="#e5e7eb" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" d="M16 42 L26 22 L32 34 L38 26 L48 42"/></svg>
